@@ -1,7 +1,7 @@
 
 <?php
 
-define('NEWS_API_KEY', '0e023f0cf4ac424e9624fa8dfd2ce73a');
+define('NEWS_API_KEY', 'MASUKKAN_API_KEY_ANDA');
 
 function http_request_get($url) {
 
